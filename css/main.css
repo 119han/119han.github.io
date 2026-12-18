@@ -2,10 +2,12 @@
     --color-dark:rgba(30, 31, 39, 0.3);
     --color-light: rgba(255, 255, 255, 0.3);
 
-    --color-background:rgba(135, 220, 255, 0.5);
+    --color-background:rgba(203, 234, 247, 0.473);
 
     --box-radius: 12px;
     --box-filter: 2px;
+
+    --color-word: #FFFFFF;
 }
 
 html,
@@ -14,6 +16,7 @@ body{
     height: 100%;
     margin: 0;
     padding: 0;
+    color: var(--color-word);
 }
 
 body {
@@ -25,4 +28,9 @@ body {
 
 ul {
     list-style-type: none;
+}
+
+a {
+    color: var(--color-word);
+    text-decoration: none;
 }

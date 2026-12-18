@@ -17,12 +17,11 @@
   right: 0;
   bottom: 0;
   background: rgba(0, 0, 0, 0.5);
-  transition: background 0.3s ease;
 }
 
 .content{
-    width: 70%;
-    height: 78%;
+    width: 85%;
+    height: 85%;
     display: flex;
     background-color: var(--color-background);
     border: 1px solid var(--color-dark);
@@ -32,15 +31,41 @@
     backdrop-filter: blur(var(--box-filter));
 }
 
-.gusi {
+.sidebar {
     display: flex;
     overflow: hidden;
-    flex: 1 0 12em;
+    justify-content: center;
+    flex: 1 0 12vw;
     background-color: var(--color-background);
     border-right: 1px solid var(--color-light);
     border-radius: 12px 0 0 12px
 }
 
+.sidebar ul {
+    padding: 8px 0px;
+}
+
+.sidebar ul li {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0.4vw 0px;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 10vw;
+    height: 3vw;
+    background-color: var(--color-background);
+    border-radius: var(--box-radius);
+    transition: background 0.3s ease;
+}
+
+.sidebar a:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
 .box{
     border-radius: var(--box-radius);
 }
